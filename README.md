@@ -1,4 +1,4 @@
-# Gabriel Bazile
+Projet d'analyse 
 
 Étudiant à l'Université de La Réunion, passionné de macroéconomie, j'apprends la finance quantitative en menant de petits projets reproductibles : des données officielles, du code Python vérifié par des tests, et enfin des limites que rencontre ces projets.
 
